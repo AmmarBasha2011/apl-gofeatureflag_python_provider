@@ -1,20 +1,20 @@
 {
-  "name": "gofeatureflag_python_provider",
-  "package": "gofeatureflag-python-provider",
-  "version": "1.0.0",
-  "title": "مكتبة gofeatureflag_python_provider — مكتبة gofeatureflag_python_provider للغة APL للغة APL",
-  "description": "مكتبة gofeatureflag_python_provider للغة APL. كلمات عربية للغة APL تلف حزمة gofeatureflag_python_provider.",
-  "entry": "gofeatureflag_python_provider_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "gofeatureflag-python-provider"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "gofeatureflag_python_provider"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-gofeatureflag_python_provider"
+ "name": "gofeatureflag_python_provider",
+ "package": "gofeatureflag-python-provider",
+ "version": "1.0.0",
+ "title": "مكتبة gofeatureflag_python_provider للغة APL",
+ "description": "مكتبة gofeatureflag_python_provider للغة APL. كلمات عربية للغة APL تلف حزمة gofeatureflag_python_provider.",
+ "entry": "gofeatureflag_python_provider_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "gofeatureflag-python-provider"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "gofeatureflag_python_provider"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-gofeatureflag_python_provider"
 }
