@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة gofeatureflag_python_provider للغة APL
 
 مكتبة gofeatureflag_python_provider للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `gofeatureflag_python_provider`.
